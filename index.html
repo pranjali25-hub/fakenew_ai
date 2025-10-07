@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fake News Detection — Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Fake News Detection</h1>
+      <p class="subtitle">Prototype UI </p>
+    </header>
+
+    <section class="card">
+      <label for="newsInput">Paste news article or headline:</label>
+      <textarea id="newsInput" placeholder="Paste text here..." rows="7"></textarea>
+
+      <div class="controls">
+        <button id="checkBtn">Check News</button>
+        <small class="note">This is a demo; model integration will come later.</small>
+      </div>
+
+      <div id="result" class="result hidden">
+        <h3 id="resLabel"></h3>
+        <p id="resText"></p>
+      </div>
+    </section>
+
+    <footer>
+      <p>Planned pipeline: Data → Cleaning → Model → API → Frontend</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
